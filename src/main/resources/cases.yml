@@ -1,0 +1,50 @@
+# ============================================================
+#  CasesKill — кейсы
+# ============================================================
+#  Каждый кейс задаётся блоком с уникальным id (латиница/цифры).
+#
+#  Поля кейса:
+#    display-name        — отображаемое имя (поддерживает &-цвета)
+#    icon                — материал иконки в меню
+#    description         — список строк описания
+#    price               — цена покупки (в валюте из config.yml)
+#    required-permission — право, нужное для открытия (пусто = не нужно)
+#    block-material       — материал блока, который можно привязать к кейсу
+#    loot                — список элементов лута
+#
+#  Элемент лута:
+#    type   — ITEM | COMMAND | PERMISSION | MONEY
+#    chance — шанс (вес) выпадения
+#    Для ITEM: material, name, lore, amount, enchanted
+#    Для COMMAND: command (команда консоли, %player% = игрок)
+#    Для PERMISSION: permission (право) / group (группа LuckPerms)
+#    Для MONEY: money (сумма)
+
+cases:
+  example:
+    display-name: "&6Примерный кейс"
+    icon: CHEST
+    description:
+      - "&7Обычный кейс для примера"
+    price: 100.0
+    required-permission: ""
+    block-material: ENDER_CHEST
+    loot:
+      - type: ITEM
+        chance: 40
+        material: DIAMOND
+        name: "&bАлмаз"
+        amount: 1
+        enchanted: false
+      - type: MONEY
+        chance: 30
+        money: 50.0
+      - type: COMMAND
+        chance: 20
+        command: "give %player% emerald 1"
+      - type: PERMISSION
+        chance: 10
+        permission: "caseskill.vip"
+
+# Привязанные блоки (создаются командой /case setblock <id>)
+blocks: {}

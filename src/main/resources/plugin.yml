@@ -1,0 +1,22 @@
+name: CasesKill
+version: 1.0.0
+main: ru.caseskill.CasesKillPlugin
+api-version: '1.20'
+authors: [Inkrouz]
+description: Система кейсов для Paper (совместимо с Geyser)
+softdepend: [Lumieconomy, LuckPerms]
+
+commands:
+  case:
+    description: Главная команда системы кейсов
+    usage: /case
+    aliases: [cases, caseskill]
+    permission: caseskill.admin
+
+permissions:
+  caseskill.admin:
+    description: Полный доступ к командам и настройке кейсов
+    default: op
+  caseskill.use:
+    description: Возможность открывать кейсы
+    default: true

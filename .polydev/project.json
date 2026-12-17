@@ -1,0 +1,9 @@
+{
+  "name": "Проект 3",
+  "templateId": "empty",
+  "agent": {
+    "profile": "light",
+    "planApproval": true,
+    "askUser": true
+  }
+}

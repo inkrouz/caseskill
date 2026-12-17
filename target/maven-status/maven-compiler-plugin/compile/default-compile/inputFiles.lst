@@ -1,0 +1,13 @@
+/workspace/src/main/java/ru/caseskill/data/PlayerDataManager.java
+/workspace/src/main/java/ru/caseskill/gui/GuiUtil.java
+/workspace/src/main/java/ru/caseskill/gui/EditManager.java
+/workspace/src/main/java/ru/caseskill/CasesKillPlugin.java
+/workspace/src/main/java/ru/caseskill/gui/MenuManager.java
+/workspace/src/main/java/ru/caseskill/cases/CaseManager.java
+/workspace/src/main/java/ru/caseskill/perm/PermsBridge.java
+/workspace/src/main/java/ru/caseskill/listener/BlockListener.java
+/workspace/src/main/java/ru/caseskill/command/CaseCommand.java
+/workspace/src/main/java/ru/caseskill/cases/Case.java
+/workspace/src/main/java/ru/caseskill/economy/EconomyBridge.java
+/workspace/src/main/java/ru/caseskill/cases/LootEntry.java
+/workspace/src/main/java/ru/caseskill/util/Chat.java
