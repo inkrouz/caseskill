@@ -385,7 +385,8 @@ public class MenuManager implements Listener {
     // ------------------------------------------------------------------ прочее
 
     private void fillBorder(Inventory inv) {
-        int[] rows = {0, 1, 7, 8};
+        // 54 slots = 6 rows (0-5). Border: first two and last two rows
+        int[] rows = {0, 1, 4, 5};
         boolean red = false;
         for (int row : rows) {
             for (int col = 0; col < 9; col++) {
